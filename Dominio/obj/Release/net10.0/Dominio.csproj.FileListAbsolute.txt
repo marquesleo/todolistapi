@@ -1,0 +1,11 @@
+/Users/leomarquesilva/ToDoList/Dominio/bin/Release/net10.0/Dominio.deps.json
+/Users/leomarquesilva/ToDoList/Dominio/bin/Release/net10.0/Dominio.dll
+/Users/leomarquesilva/ToDoList/Dominio/bin/Release/net10.0/Dominio.pdb
+/Users/leomarquesilva/ToDoList/Dominio/obj/Release/net10.0/Dominio.GeneratedMSBuildEditorConfig.editorconfig
+/Users/leomarquesilva/ToDoList/Dominio/obj/Release/net10.0/Dominio.AssemblyInfoInputs.cache
+/Users/leomarquesilva/ToDoList/Dominio/obj/Release/net10.0/Dominio.AssemblyInfo.cs
+/Users/leomarquesilva/ToDoList/Dominio/obj/Release/net10.0/Dominio.csproj.CoreCompileInputs.cache
+/Users/leomarquesilva/ToDoList/Dominio/obj/Release/net10.0/Dominio.dll
+/Users/leomarquesilva/ToDoList/Dominio/obj/Release/net10.0/refint/Dominio.dll
+/Users/leomarquesilva/ToDoList/Dominio/obj/Release/net10.0/Dominio.pdb
+/Users/leomarquesilva/ToDoList/Dominio/obj/Release/net10.0/ref/Dominio.dll

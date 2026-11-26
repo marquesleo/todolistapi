@@ -1,0 +1,15 @@
+/Users/leomarquesilva/ToDoList/Application/bin/Release/net10.0/Application.deps.json
+/Users/leomarquesilva/ToDoList/Application/bin/Release/net10.0/Application.dll
+/Users/leomarquesilva/ToDoList/Application/bin/Release/net10.0/Application.pdb
+/Users/leomarquesilva/ToDoList/Application/bin/Release/net10.0/Dominio.dll
+/Users/leomarquesilva/ToDoList/Application/bin/Release/net10.0/Dominio.pdb
+/Users/leomarquesilva/ToDoList/Application/obj/Release/net10.0/Application.csproj.AssemblyReference.cache
+/Users/leomarquesilva/ToDoList/Application/obj/Release/net10.0/Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/leomarquesilva/ToDoList/Application/obj/Release/net10.0/Application.AssemblyInfoInputs.cache
+/Users/leomarquesilva/ToDoList/Application/obj/Release/net10.0/Application.AssemblyInfo.cs
+/Users/leomarquesilva/ToDoList/Application/obj/Release/net10.0/Application.csproj.CoreCompileInputs.cache
+/Users/leomarquesilva/ToDoList/Application/obj/Release/net10.0/Applicat.44B5EDA2.Up2Date
+/Users/leomarquesilva/ToDoList/Application/obj/Release/net10.0/Application.dll
+/Users/leomarquesilva/ToDoList/Application/obj/Release/net10.0/refint/Application.dll
+/Users/leomarquesilva/ToDoList/Application/obj/Release/net10.0/Application.pdb
+/Users/leomarquesilva/ToDoList/Application/obj/Release/net10.0/ref/Application.dll
